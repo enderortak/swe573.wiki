@@ -7,6 +7,7 @@ which
 * process the data
 
 * Authorization and authentication
+* Registration
 * Create and manage user profiles
 * Admin
 * Moderator
