@@ -34,7 +34,7 @@ database.
 4. The user is not logged in and an error message is shown. The user is again
 asked to provide user name and password
 
-**RQ 6.1.5.** Scenario 6.1.3 should be supported by the system.
+**RQ 6.1.5.** Scenario 1.1.3 should be supported by the system.
 
 **RQ 6.1.6.** When a user reaches the system and is not logged in he/she should be asked to provide a username and a password. No other information should be provided to the user.
 
