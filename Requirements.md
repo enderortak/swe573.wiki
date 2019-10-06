@@ -26,6 +26,7 @@ not logged in.
 **RQ 1.1.4.** Scenario 1.1.2 should be supported by the system.
 
 **Scenario 1.1.3.** Failed user login
+
 *Precondition: The user is not logged in.*
 1. The user accesses the system.
 2. The user is asked to provide a user name and password on a log-in page.
