@@ -34,12 +34,12 @@ database.
 4. The user is not logged in and an error message is shown. The user is again
 asked to provide user name and password
 
-**RQ 6.1.5.** Scenario 1.1.3 should be supported by the system.
+**RQ 1.1.5.** Scenario 1.1.3 should be supported by the system.
 
-**RQ 6.1.6.** When a user reaches the system and is not logged in he/she should be asked to provide a username and a password. No other information should be provided to the user.
+**RQ 1.1.6.** When a user reaches the system and is not logged in he/she should be asked to provide a username and a password. No other information should be provided to the user.
 
-**RQ 6.1.7.** When a user submits a username and a password, they should be compared to the list of users and if the user should be granted access to the system the server-state should be changed to “logged in” and the functionality page shown.
+**RQ 1.1.7.** When a user submits a username and a password, they should be compared to the list of users and if the user should be granted access to the system the server-state should be changed to “logged in” and the functionality page shown.
 
-**RQ 6.1.8.** All pages shown to a logged in user should include a log out functionality, e.g. a button for logging out of the system.
+**RQ 1.1.8.** All pages shown to a logged in user should include a log out functionality, e.g. a button for logging out of the system.
 
-**RQ 6.1.9.** If a logged in user is inactive for longer than 20 minutes he/she should be logged out and required to log in again before continuing using the system.
+**RQ 1.1.9.** If a logged in user is inactive for longer than 20 minutes he/she should be logged out and required to log in again before continuing using the system.
