@@ -45,36 +45,53 @@ asked to provide user name and password
 
 **RQ 1.1.9.** If a logged in user is inactive for longer than 20 minutes he/she should be logged out and required to log in again before continuing using the system.
 
-# 2. Community Functions
+## 1.2. User authorization
 
-## 2.1 Creating a Community
+## 1.3 Creating a Community
 
-**RQ 2.1.1.** System users shall be able to create their own community by filling a form.
+**RQ 1.3.1.** System users shall be able to create their own community by filling a form.
 
-**RQ 2.1.2.** Each system user can create multiple communities.
+**RQ 1.3.2.** Each system user can create multiple communities.
 
-**RQ 2.1.3.** Each community name should be unique.
+**RQ 1.3.3.** Each community name should be unique.
 
-**RQ 2.1.4.** System members shall be given the "community owner" role for the communities they have created.
+**RQ 1.3.4.** System members shall be given the "community owner" role for the communities they have created.
 
-**RQ 2.1.5.** Community owners shall be able to edit information and configuration of the community.
+**RQ 1.3.5.** Community owners shall be able to edit information and configuration of the community.
 
-**RQ 2.1.6.** Community owner shall be able to create community-specific data types.
+**RQ 1.3.6.** Community owner shall be able to create community-specific data types.
 
-**RQ 2.1.7.** Community owners shall be able to perform all actions which community members can perform.
+**RQ 1.3.7.** Community owners shall be able to perform all actions which community members can perform.
 
-**RQ 2.1.8.** Community owners shall be able to dismiss their communities any time they want.
+**RQ 1.3.8.** Community owners shall be able to dismiss their communities any time they want.
 
-## 2.2 Joining a Community
+## 1.4 Joining a Community
 
-**RQ 2.2.1.** System users shall be able to join communities which they desire.
+**RQ 1.4.1.** System users shall be able to join communities which they desire.
 
-**RQ 2.2.2.** For one user, community member state can be either "member" or "not member" for each community.
+**RQ 1.4.2.** For one user, community member state can be either "member" or "not member" for each community.
 
-**RQ 2.2.3.** Each user can be a member of multiple communities.
+**RQ 1.4.3.** Each user can be a member of multiple communities.
 
-**RQ 2.1.4.** System members shall be given the "community member" role for the communities they have joined.
+**RQ 1.4.4.** System members shall be given the "community member" role for the communities they have joined.
 
-**RQ 2.1.5.** Community members shall be able to add new content, edit their own content and comment/rate other users' contents.
+**RQ 1.4.5.** Community members shall be able to add new content, edit their own content and comment/rate other users' contents.
 
-**RQ 2.1.6.** Community members shall be able to end their community memberships any time they want.
+**RQ 1.4.6.** Community members shall be able to end their community memberships any time they want.
+
+## 1.5 Creating/Editing/Deleting Community Content
+
+**RQ 1.5.1.** Community members shall be able to create community-specific content by using content-specific forms.
+
+**RQ 1.5.2.** Community members shall be able to edit/delete the content they have created.
+
+**RQ 1.5.3.** Community owners shall be able to edit/delete the content which belongs to their community.
+
+## 1.6 Community Content Interactions
+
+**RQ 1.6.1.** Community members shall be able to comment/rate community content created by other users.
+
+**RQ 1.6.2.** Community members shall be able to delete their comments or undo their rating actions.
+
+**RQ 1.6.3.** Community owners shall be able to edit/delete the content interactions which belong to their community.
+
