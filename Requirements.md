@@ -44,3 +44,37 @@ asked to provide user name and password
 **RQ 1.1.8.** All pages shown to a logged in user should include a log out functionality, e.g. a button for logging out of the system.
 
 **RQ 1.1.9.** If a logged in user is inactive for longer than 20 minutes he/she should be logged out and required to log in again before continuing using the system.
+
+# 2. Community Functions
+
+## 2.1 Creating a Community
+
+**RQ 2.1.1.** System users shall be able to create their own community by filling a form.
+
+**RQ 2.1.2.** Each system user can create multiple communities.
+
+**RQ 2.1.3.** Each community name should be unique.
+
+**RQ 2.1.4.** System members shall be given the "community owner" role for the communities they have created.
+
+**RQ 2.1.5.** Community owners shall be able to edit information and configuration of the community.
+
+**RQ 2.1.6.** Community owner shall be able to create community-specific data types.
+
+**RQ 2.1.7.** Community owners shall be able to perform all actions which community members can perform.
+
+**RQ 2.1.8.** Community owners shall be able to dismiss their communities any time they want.
+
+## 2.2 Joining a Community
+
+**RQ 2.2.1.** System users shall be able to join communities which they desire.
+
+**RQ 2.2.2.** For one user, community member state can be either "member" or "not member" for each community.
+
+**RQ 2.2.3.** Each user can be a member of multiple communities.
+
+**RQ 2.1.4.** System members shall be given the "community member" role for the communities they have joined.
+
+**RQ 2.1.5.** Community members shall be able to add new content, edit their own content and comment/rate other users' contents.
+
+**RQ 2.1.6.** Community members shall be able to end their community memberships any time they want.
