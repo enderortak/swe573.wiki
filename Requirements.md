@@ -118,3 +118,14 @@ asked to provide user name and password
 
 **RQ 1.6.3.** Community owners shall be able to edit/delete the content interactions which belong to their community.
 
+# 2 Non-Functional Requirements
+
+**RQ 2.1.** The system should be designed as a web application.
+
+**RQ 2.2.** The system should be hosted on a public server.
+
+**RQ 2.3.** PostgreSQL or MongoDB shall be used for data storage.
+
+**RQ 2.4.** The system should be implemented in Java or Python programming language.
+
+**RQ 2.5.** Source code of the system should be available on GitHub.
