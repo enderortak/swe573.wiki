@@ -47,6 +47,29 @@ asked to provide user name and password
 
 ## 1.2. User authorization
 
+**RQ 1.2.1.** For one user the system-wide user role shall be one of the following:
+
+* Visitor (Users without accounts or not logged in system users)
+* System user (Logged in users)
+* System administrator
+
+**RQ 1.2.2.** Users with "visitor" role shall be able to sign up and view the public content of communities.
+
+**RQ 1.2.3.** Users with "system user" role shall be able to join and create communities.
+
+**RQ 1.2.4.** Users with "system administrator" role shall be able perform all available operations, plus some system administrative operations.
+
+**RQ 1.2.5.** There shall be 2 community-specific roles:
+
+* Community owner
+* Community member
+
+**RQ 1.2.6.** Users shall be able to have different roles for different communities.
+
+**RQ 1.2.7.** Users with "community owner" role shall be able to perform all operations which users with "community member" role are able to perform, plus community-specific administrative operations. (Details are given in sections, 1.3, 1.5 and 1.6)
+
+**RQ 1.2.8.** Users with "community member" role shall be able to perform community-specific content operations. (Details are given in sections, 1.4, 1.5 and 1.6)
+
 ## 1.3 Creating a Community
 
 **RQ 1.3.1.** System users shall be able to create their own community by filling a form.
@@ -61,7 +84,7 @@ asked to provide user name and password
 
 **RQ 1.3.6.** Community owner shall be able to create community-specific data types.
 
-**RQ 1.3.7.** Community owners shall be able to perform all actions which community members can perform.
+**RQ 1.3.7.** Community owners shall be able to perform all operations which community members can perform.
 
 **RQ 1.3.8.** Community owners shall be able to dismiss their communities any time they want.
 
@@ -91,7 +114,7 @@ asked to provide user name and password
 
 **RQ 1.6.1.** Community members shall be able to comment/rate community content created by other users.
 
-**RQ 1.6.2.** Community members shall be able to delete their comments or undo their rating actions.
+**RQ 1.6.2.** Community members shall be able to delete their comments or undo their rating operations.
 
 **RQ 1.6.3.** Community owners shall be able to edit/delete the content interactions which belong to their community.
 
