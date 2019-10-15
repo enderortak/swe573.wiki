@@ -82,7 +82,7 @@ asked to provide user name and password
 
 **RQ 1.3.5.** Community owners shall be able to edit information and configuration of the community.
 
-**RQ 1.3.6.** Community owner shall be able to create community-specific data types.
+**RQ 1.3.6.** Community owner shall be able to create community-specific data types. (Communities may have more than one community-specific data types)
 
 **RQ 1.3.7.** Community owners shall be able to perform all operations which community members can perform.
 
