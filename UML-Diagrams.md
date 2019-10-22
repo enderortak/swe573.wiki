@@ -1,3 +1,5 @@
+# Use Case Diagram
+![Use Case Diagram](http://tinyimg.io/i/ImCJZeR.png)
 # Sequence Diagrams
 ## Create Community
 ![Create community](http://tinyimg.io/i/qPwW6cE.png)
