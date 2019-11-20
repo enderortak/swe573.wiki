@@ -1,3 +1,5 @@
+Milestone 1
+----------------------
 * Create the class diagram
 * Create the use case diagram
 * Create a sequence diagram for login
@@ -10,4 +12,4 @@
 * Create associations between domain classes using the ORM library
 * Validate the associations between domain classes
 * Build a web service which handles CRUD operations of domain objects
-* Validate web service methods
+* Validate web service methods using Postman
