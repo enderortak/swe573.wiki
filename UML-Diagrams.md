@@ -1,5 +1,5 @@
 # Use Case Diagram
-![Use Case Diagram](http://tinyimg.io/i/ImCJZeR.png)
+![Use Case Diagram](https://camo.githubusercontent.com/16d7daaa03d8218f67832b3903c6d8183272a941/687474703a2f2f74696e79696d672e696f2f692f496d434a5a65522e706e67)
 # Sequence Diagrams
 ## Create Community
 ![Create community](http://tinyimg.io/i/qPwW6cE.png)
