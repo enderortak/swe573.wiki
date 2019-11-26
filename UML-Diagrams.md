@@ -1,4 +1,4 @@
-[Use Case Diagram](https://camo.githubusercontent.com/16d7daaa03d8218f67832b3903c6d8183272a941/687474703a2f2f74696e79696d672e696f2f692f496d434a5a65522e706e67)
+[Use Case Diagram](https://camo.githubusercontent.com/16d7daaa03d8218f67832b3903c6d8183272a941/687474703a2f2f74696e79696d672e696f2f692f496d434a5a65522e706e67)<br />
 [Class Diagram](https://user-images.githubusercontent.com/10289426/69627789-6376ff00-105c-11ea-9ccc-354f80fe112d.png)
 
 Sequence Diagrams
